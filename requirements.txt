@@ -1,0 +1,7 @@
+google-generativeai      # The Brain (Gemini API)
+yfinance                 # The Stock Data (Free)
+duckduckgo-search        # The News Search (Free)
+streamlit                # The Website UI
+pandas                   # Data formatting
+matplotlib               # Graphing
+python-dotenv            # Managing security
